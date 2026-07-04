@@ -23,7 +23,7 @@ export default function Bio() {
             {/* Main Bio Image Frame */}
             <div className="relative group w-full max-w-sm aspect-[3/4] rounded-2xl overflow-hidden bg-brand-gray border border-white/10 shadow-2xl">
               <img
-                src="/src/assets/images/profile.jpg"
+                src="/images/profile.jpg"
                 alt="DJ GolfRedmouth Portrait"
                 className="w-full h-full object-cover transition-all duration-700 ease-out scale-100 group-hover:scale-105 brightness-95 group-hover:brightness-105"
                 referrerPolicy="no-referrer"
