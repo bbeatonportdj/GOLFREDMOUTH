@@ -1,0 +1,6 @@
+{
+  "name": "DJ GolfRedmouth Portfolio",
+  "description": "The official online portfolio and bio for DJ GolfRedmouth (DJ Red Mouse) - Professional Senior Editor and Club DJ specializing in EDM, Trance, Bass House, Hard Techno, and Bounce.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

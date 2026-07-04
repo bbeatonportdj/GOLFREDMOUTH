@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --brand-accent: #ff1e56;
+  --brand-accent-glow: rgba(255, 30, 86, 0.6);
+  --brand-accent-glow-sub: rgba(255, 30, 86, 0.4);
+  --brand-accent-shadow: rgba(255, 30, 86, 0.15);
+  --brand-accent-border: rgba(255, 30, 86, 0.2);
+  --brand-accent-border-sub: rgba(255, 30, 86, 0.1);
+}
+
+.theme-blue {
+  --brand-accent: #00f2fe;
+  --brand-accent-glow: rgba(0, 242, 254, 0.6);
+  --brand-accent-glow-sub: rgba(0, 242, 254, 0.4);
+  --brand-accent-shadow: rgba(0, 242, 254, 0.15);
+  --brand-accent-border: rgba(0, 242, 254, 0.2);
+  --brand-accent-border-sub: rgba(0, 242, 254, 0.1);
+}
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-red: var(--brand-accent);
+  --color-brand-dark: #020205;
+  --color-brand-card: rgba(255, 255, 255, 0.05);
+  --color-brand-gray: rgba(255, 255, 255, 0.08);
+}
+
+/* Custom styles for glowing effects */
+.neon-glow-red {
+  text-shadow: 0 0 10px var(--brand-accent-glow), 0 0 20px var(--brand-accent-glow-sub);
+}
+
+.neon-border-red {
+  box-shadow: 0 0 15px var(--brand-accent-border), inset 0 0 15px var(--brand-accent-border-sub);
+}
+
+.neon-glow-blue {
+  text-shadow: 0 0 10px rgba(0, 242, 254, 0.6), 0 0 20px rgba(0, 242, 254, 0.4);
+}
+
+.neon-border-blue {
+  box-shadow: 0 0 15px rgba(0, 242, 254, 0.2), inset 0 0 15px rgba(0, 242, 254, 0.1);
+}
+
+/* Frosted glass utilities */
+.glass-panel {
+  background-color: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-panel-hover:hover {
+  background-color: rgba(255, 255, 255, 0.09);
+  border-color: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 10px 30px -10px var(--brand-accent-shadow);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #020205;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--brand-accent);
+}
+
