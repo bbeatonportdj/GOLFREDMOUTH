@@ -14,12 +14,16 @@ export default function Hero({ onPlayClick, onBookClick }: HeroProps) {
       className="relative min-h-screen flex items-center justify-center bg-brand-dark overflow-hidden pt-20"
     >
       {/* Dynamic Ambient Background Lights */}
-      <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute top-[-10%] left-[-10%] w-[45%] h-[45%] bg-brand-red/25 rounded-full blur-[120px] animate-pulse" style={{ animationDuration: '10s' }} />
-        <div className="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] bg-violet-800/25 rounded-full blur-[150px] animate-pulse" style={{ animationDuration: '14s' }} />
-        <div className="absolute top-[20%] right-[10%] w-[35%] h-[35%] bg-orange-500/15 rounded-full blur-[100px] animate-pulse" style={{ animationDuration: '8s' }} />
-        {/* Fine grid overlay */}
-        <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.01)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.01)_1px,transparent_1px)] bg-[size:40px_40px] opacity-25" />
+      <div className="absolute inset-0 z-0">
+        <motion.img 
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 0.4 }}
+          transition={{ duration: 1.5 }}
+          src="/images/f2d1be70-a513-4fc0-bf98-50c9dc826842.jpeg" 
+          alt="DJ Background" 
+          className="w-full h-full object-cover"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-brand-dark/80 via-transparent to-brand-dark" />
       </div>
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-16 sm:py-24 flex flex-col items-center justify-center text-center z-10">
